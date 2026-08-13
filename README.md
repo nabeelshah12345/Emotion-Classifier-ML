@@ -85,7 +85,7 @@ The final model and required components were saved using Joblib:
 
 You can try the deployed application here:
 
-👉 **[Live Demo](YOUR_LIVE_DEMO_LINK)**
+👉 **Live Demo**     : https://emotion-classifier-by-nabeel.streamlit.app/
 
 ---
 
